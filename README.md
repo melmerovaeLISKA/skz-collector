@@ -1,0 +1,4 @@
+# SKZ Album Collector
+Open index.html in a modern browser or publish it using GitHub Pages. No server or dependencies. Collection and user-added photos are stored in localStorage; export/import JSON for backups or device transfer. Private browsing and clearing site data may remove progress. The catalog is provisional, copied from the conversation, not verified. Covers are text placeholders until user adds photos; the header is a text wordmark, not official artwork. Source code is MIT licensed; no rights to third-party artwork or trademarks are granted. Unofficial fan project.
+
+V2: Editor alb a verzí, vlastní obaly a fotografie obsahu, IndexedDB, export/import JSON. Otevřete index.html v prohlížeči podporujícím IndexedDB; lokální soubory mohou být na některých telefonech omezené. Katalog je pracovní, obrázky nejsou přibaleny.
